@@ -608,6 +608,10 @@ a {
   padding: 34px;
 }
 
+.work-span {
+  grid-column: 1 / -1;
+}
+
 .work-feature h3 {
   font-size: 1.7rem;
 }
